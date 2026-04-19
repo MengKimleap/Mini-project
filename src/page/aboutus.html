@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="About our story , and our passion for fragrances" />
+    <title>About Us</title>
+    <meta name="author" content="Perfume Store">
+    <link rel="stylesheet" href="/src/output.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="bg-gray-800 fixed w-full z-20 top-0 start-0 ">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="/index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="/src/image/perfume.png" class="h-7" alt="Flowbite Logo" />
+                <span class="font-family self-center text-xl whitespace-nowrap text-white">Perfume Store</span>
+            </a>
+            <button data-collapse-toggle="navbar-multi-level-dropdown" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+                aria-controls="navbar-multi-level-dropdown" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+                </svg>
+            </button>
+            <div class="hidden w-full md:block md:w-auto" id="navbar-multi-level-dropdown">
+                <ul
+                    class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+                    <li>
+                        <a href="/index.html"
+                            class="block py-2 px-3 text-b bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0 text-white"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li class="relative group">
+                        <button id="multiLevelDropdownButton" data-dropdown-toggle="multi-dropdown"
+                            data-dropdown-trigger="hover"
+                            class="flex items-center justify-between w-full py-2 px-3 rounded font-medium text-heading md:w-auto hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 text-white">
+                            Product
+                            <svg class="w-4 h-4 ms-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                                height="24" fill="none" viewBox="0 0 24 24">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m19 9-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <!-- Dropdown menu -->
+                        <div id="multi-dropdown"
+                            class="absolute left-0 top-full mt-1 z-10 hidden group-hover:block border border-white rounded-base shadow-lg w-44 bg-gray-800 text-white">
+                            <ul class="p-2 text-sm text-body font-medium " aria-labelledby="multiLevelDropdownButton">
+                                <li>
+                                    <a href="/src/page/prada.html"
+                                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">PRADA</a>
+                                </li>
+                                <li>
+                                    <a href="/src/page/Fendi.html"
+                                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">FENDI</a>
+                                </li>
+                                <li>
+                                    <a href="/src/page/Calvin_klein.html"
+                                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Calvin
+                                        Klein</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="/src/page/aboutus.html"
+                            class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <a href="/src/page/contact.html"
+                            class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white">Contact</a>
+                    </li>
+                   <li>
+                        <a href="/src/page/login.html"
+                            class="block py-2 px-3 text-heading rounded  md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white underline">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <!-- section -->
+        <section class="w-full pt-20">
+            <div class="flex flex-col md:flex-row w-full mx-auto max-w-screen-xl gap-4">
+
+                <!-- Left Card -->
+                <div
+                    class="w-full md:w-1/2 h-70 md:h-80 lg:h-96 bg-gray-400 flex items-center justify-center rounded-lg overflow-hidden">
+                    <img src="/src/image/perfume-3.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <!-- Right Card -->
+                <div
+                    class="w-full md:w-1/2 h-70 md:h-80 lg:h-96 bg-gray-200 flex flex-col items-center justify-start pt-6 text-center px-4 rounded-lg">
+
+                    <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-3">
+                        ABOUT US
+                    </h2>
+
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        We believe that fragrance is more than just a scent — it is a memory,
+                        a feeling, and a personal identity. Our perfumes are crafted with
+                        passion to bring elegance and confidence to every moment.
+                    </p>
+
+                    <p class="text-gray-600 leading-relaxed">
+                        Inspired by nature and luxury, each bottle tells a unique story
+                        designed for those who appreciate beauty and sophistication.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- customer review -->
+        <section class="bg-gray-100 py-16">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+
+                <h2 class="text-3xl font-bold mb-12">What Our Customers Say</h2>
+
+                <div class="grid md:grid-cols-3 gap-8 mt-5">
+
+                    <!-- Card 1 -->
+                    <div class="bg-gray-300 p-6 rounded-2xl shadow-md ">
+
+                        <!-- Stars -->
+                        <div class="flex justify-center mb-4 text-yellow-400 text-lg">
+                            ★★★★★
+                        </div>
+
+                        <!-- Review -->
+                        <p class="text-gray-600 mb-4 italic">
+                            "Amazing scent! I get compliments every day."
+                        </p>
+
+                        <!-- Name -->
+                        <h3 class="font-semibold">Sarah</h3>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-gray-300 p-6 rounded-2xl shadow-md">
+
+                        <div class="flex justify-center mb-4 text-yellow-400 text-lg">
+                            ★★★★☆
+                        </div>
+
+                        <p class="text-gray-600 mb-4 italic">
+                            "Very elegant and long-lasting fragrance."
+                        </p>
+
+                        <h3 class="font-semibold">David</h3>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-gray-300 p-6 rounded-2xl shadow-md">
+
+                        <div class="flex justify-center mb-4 text-yellow-400 text-lg">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-gray-600 mb-4 italic">
+                            "Perfect for special occasions. Love it!"
+                        </p>
+
+                        <h3 class="font-semibold">Anna</h3>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+       <!-- footers -->
+    <footer class="bg-gray-800 text-white mt-5">
+        <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+            <div class="md:flex md:justify-between">
+                <div class="mb-6 md:mb-0 md:order-2">
+                    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+                        <img src="/src/image/perfume.png" class="h-7" alt="Flowbite Logo" />
+                        <span class="font-family self-center text-xl whitespace-nowrap text-white">Perfume</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3 md:order-1">
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Resources</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="https://flowbite.com/" class="hover:underline">Flowbite</a>
+                            </li>
+                            <li>
+                                <a href="https://tailwindcss.com/" class="hover:underline">Tailwind CSS</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Follow us</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="https://github.com/themesberg/flowbite" class="hover:underline ">Github</a>
+                            </li>
+                            <li>
+                                <a href="https://discord.gg/4eeurUVvTy" class="hover:underline">Discord</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="#" class="hover:underline">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+            <div class="sm:flex sm:items-center sm:justify-between">
+                <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/"
+                        class="hover:underline">Flowbite™</a>. All Rights Reserved.
+                </span>
+                <div class="flex mt-4 sm:justify-center sm:mt-0">
+                    <a href="#" class="text-body hover:text-heading">
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                        <span class="sr-only">Facebook page</span>
+                    </a>
+                    <a href="#" class="text-body hover:text-heading ms-5">
+                        <img src="/src/image/round.png" alt="" class="w-5 h-5">
+                        <span class="sr-only">Discord community</span>
+                    </a>
+                    <a href="#" class="text-body hover:text-heading ms-5">
+                        <img src="/src/image/instagram.png" alt="" class="w-5 h-5">
+                        <span class="sr-only">Instagram page</span>
+                    </a>
+                    <a href="https://github.com/" class="text-body hover:text-heading ms-5">
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                        <span class="sr-only">GitHub account</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
